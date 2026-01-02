@@ -1,0 +1,32 @@
+version: '3.8'
+
+networks:
+  dmz:
+  internal:
+
+services:
+  web:
+    image: nginx
+    container_name: web_server
+    networks:
+      - dmz
+    ports:
+      - "80:80"
+    volumes:
+      - ./logs/nginx:/var/log/nginx
+
+  app:
+    image: alpine
+    container_name: internal_app
+    command: sh -c "while true; do echo 'App running'; sleep 30; done"
+    networks:
+      - internal
+
+  attacker_sim:
+    image: alpine
+    container_name: attacker_sim
+    command: sh -c "while true; do echo 'FAILED LOGIN from 1.2.3.4' >> /logs/auth.log; sleep 10; done"
+    volumes:
+      - ./logs/system:/logs
+    networks:
+      - dmz

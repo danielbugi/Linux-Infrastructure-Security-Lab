@@ -1,0 +1,11 @@
+2026/01/02 16:45:50 [notice] 1#1: using the "epoll" event method
+2026/01/02 16:45:50 [notice] 1#1: nginx/1.29.4
+2026/01/02 16:45:50 [notice] 1#1: built by gcc 14.2.0 (Debian 14.2.0-19) 
+2026/01/02 16:45:50 [notice] 1#1: OS: Linux 6.14.0-37-generic
+2026/01/02 16:45:50 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2026/01/02 16:45:50 [notice] 1#1: start worker processes
+2026/01/02 16:45:50 [notice] 1#1: start worker process 29
+2026/01/02 16:45:50 [notice] 1#1: start worker process 30
+2026/01/02 16:48:51 [error] 29#29: *1 open() "/usr/share/nginx/html/favicon.ico" failed (2: No such file or directory), client: 172.18.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "0.0.0.0", referrer: "http://0.0.0.0/"
+2026/01/02 16:49:52 [error] 29#29: *1 open() "/usr/share/nginx/html/favicon.ico" failed (2: No such file or directory), client: 172.18.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "0.0.0.0", referrer: "http://0.0.0.0/"
+2026/01/02 16:49:54 [error] 30#30: *2 open() "/usr/share/nginx/html/favicon.ico" failed (2: No such file or directory), client: 172.18.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "0.0.0.0", referrer: "http://0.0.0.0/"

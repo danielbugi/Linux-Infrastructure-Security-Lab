@@ -1,0 +1,7 @@
+172.18.0.1 - - [02/Jan/2026:16:48:51 +0000] "GET / HTTP/1.1" 200 615 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0" "-"
+172.18.0.1 - - [02/Jan/2026:16:48:51 +0000] "GET /favicon.ico HTTP/1.1" 404 153 "http://0.0.0.0/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0" "-"
+172.18.0.1 - - [02/Jan/2026:16:49:52 +0000] "GET / HTTP/1.1" 200 615 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0" "-"
+172.18.0.1 - - [02/Jan/2026:16:49:52 +0000] "GET /favicon.ico HTTP/1.1" 404 153 "http://0.0.0.0/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0" "-"
+172.18.0.1 - - [02/Jan/2026:16:49:53 +0000] "GET / HTTP/1.1" 200 615 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0" "-"
+172.18.0.1 - - [02/Jan/2026:16:49:54 +0000] "GET /favicon.ico HTTP/1.1" 404 153 "http://0.0.0.0/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0" "-"
+172.18.0.1 - - [02/Jan/2026:16:49:54 +0000] "GET / HTTP/1.1" 304 0 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0" "-"
